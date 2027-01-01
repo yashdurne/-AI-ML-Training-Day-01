@@ -1,0 +1,102 @@
+{
+  "source_file": "data/employees_raw.csv",
+  "row_count": 20,
+  "column_count": 8,
+  "exact_duplicate_rows": 1,
+  "all_null_rows": 0,
+  "key_column": "emp_id",
+  "duplicate_key_values": 1,
+  "columns": {
+    "emp_id": {
+      "dtype": "int64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_non_null": 19,
+      "numeric_stats": {
+        "min": 101.0,
+        "max": 119.0,
+        "mean": 109.6,
+        "median": 109.5,
+        "std": 5.76
+      }
+    },
+    "name": {
+      "dtype": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_non_null": 18
+    },
+    "age": {
+      "dtype": "float64",
+      "missing_count": 2,
+      "missing_pct": 10.0,
+      "unique_non_null": 12,
+      "numeric_stats": {
+        "min": 23.0,
+        "max": 35.0,
+        "mean": 29.06,
+        "median": 29.0,
+        "std": 3.15
+      }
+    },
+    "department": {
+      "dtype": "str",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_non_null": 4
+    },
+    "city": {
+      "dtype": "str",
+      "missing_count": 1,
+      "missing_pct": 5.0,
+      "unique_non_null": 11
+    },
+    "salary": {
+      "dtype": "float64",
+      "missing_count": 1,
+      "missing_pct": 5.0,
+      "unique_non_null": 18,
+      "numeric_stats": {
+        "min": 52000.0,
+        "max": 98000.0,
+        "mean": 73815.79,
+        "median": 75000.0,
+        "std": 13200.6
+      }
+    },
+    "years_exp": {
+      "dtype": "float64",
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_non_null": 14,
+      "numeric_stats": {
+        "min": 1.0,
+        "max": 9.5,
+        "mean": 4.67,
+        "median": 4.25,
+        "std": 2.32
+      }
+    },
+    "performance_score": {
+      "dtype": "float64",
+      "missing_count": 1,
+      "missing_pct": 5.0,
+      "unique_non_null": 14,
+      "numeric_stats": {
+        "min": 3.6,
+        "max": 4.9,
+        "mean": 4.31,
+        "median": 4.4,
+        "std": 0.38
+      }
+    }
+  },
+  "warnings": [
+    "Found 1 exact duplicate row(s).",
+    "Found 1 duplicate value(s) in key column 'emp_id'.",
+    "Column 'age' has 2 missing value(s) (10.0%).",
+    "Column 'city' has 1 missing value(s) (5.0%).",
+    "Column 'salary' has 1 missing value(s) (5.0%).",
+    "Column 'performance_score' has 1 missing value(s) (5.0%)."
+  ]
+}

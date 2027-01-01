@@ -1,0 +1,21 @@
+emp_id,name,age,department,city,salary,years_exp,performance_score
+101,Aarav Sharma,26,Engineering,Bengaluru,65000,3.0,4.2
+102,Priya Patel,29,Data Science,Mumbai,78000,5.0,4.6
+103,Rohan Verma,,Engineering,Delhi,54000,2.0,3.8
+104,Ananya Nair,31,Product,Kochi,82000,6.5,4.7
+105,Vikram Rao,28,Data Science,Hyderabad,,4.0,4.1
+106,Sneha Kulkarni,27,Engineering,Pune,69000,3.5,
+107,Karan Mehta,33,Product,Ahmedabad,91000,8.0,4.8
+108,Meera Iyer,25,Marketing,Chennai,61000,2.5,3.9
+109,Siddharth Joshi,30,Engineering,Jaipur,75000,5.5,4.4
+110,Neha Gupta,29,Data Science,Kolkata,73500,4.5,4.3
+102,Priya Patel,29,Data Science,Mumbai,78000,5.0,4.6
+111,Arjun Reddy,32,Marketing,,88000,7.0,4.5
+112,Divya Singh,23,Engineering,Noida,52000,1.0,3.7
+113,Kabir Malhotra,35,Product,Mumbai,98000,9.5,4.9
+114,Riya Deshmukh,28,Data Science,Pune,76000,4.0,4.4
+115,Omkar Kulkarni,26,Marketing,Bengaluru,60000,2.5,4.0
+116,Tanvi Joshi,30,Engineering,Hyderabad,80000,5.5,4.5
+117,Vikram Rao,28,Data Science,Hyderabad,72000,4.0,4.1
+118,Pooja Menon,,Marketing,Kochi,58000,2.0,3.6
+119,Nikhil Jain,34,Engineering,Delhi,92000,8.5,4.7

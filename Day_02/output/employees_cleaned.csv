@@ -1,0 +1,20 @@
+emp_id,name,age,department,city,salary,years_exp,performance_score,department_head,budget_lakhs
+101,Aarav Sharma,26.0,Engineering,Bengaluru,65000.0,3.0,4.2,Suresh Menon,120
+102,Priya Patel,29.0,Data Science,Mumbai,78000.0,5.0,4.6,Dr. Kavita Rao,95
+103,Rohan Verma,29.0,Engineering,Delhi,54000.0,2.0,3.8,Suresh Menon,120
+104,Ananya Nair,31.0,Product,Kochi,82000.0,6.5,4.7,Rajeev Khanna,70
+105,Vikram Rao,28.0,Data Science,Hyderabad,74250.0,4.0,4.1,Dr. Kavita Rao,95
+106,Sneha Kulkarni,27.0,Engineering,Pune,69000.0,3.5,4.35,Suresh Menon,120
+107,Karan Mehta,33.0,Product,Ahmedabad,91000.0,8.0,4.8,Rajeev Khanna,70
+108,Meera Iyer,25.0,Marketing,Chennai,61000.0,2.5,3.9,Nandini Bose,55
+109,Siddharth Joshi,30.0,Engineering,Jaipur,75000.0,5.5,4.4,Suresh Menon,120
+110,Neha Gupta,29.0,Data Science,Kolkata,73500.0,4.5,4.3,Dr. Kavita Rao,95
+111,Arjun Reddy,32.0,Marketing,Unknown,88000.0,7.0,4.5,Nandini Bose,55
+112,Divya Singh,23.0,Engineering,Noida,52000.0,1.0,3.7,Suresh Menon,120
+113,Kabir Malhotra,35.0,Product,Mumbai,98000.0,9.5,4.9,Rajeev Khanna,70
+114,Riya Deshmukh,28.0,Data Science,Pune,76000.0,4.0,4.4,Dr. Kavita Rao,95
+115,Omkar Kulkarni,26.0,Marketing,Bengaluru,60000.0,2.5,4.0,Nandini Bose,55
+116,Tanvi Joshi,30.0,Engineering,Hyderabad,80000.0,5.5,4.5,Suresh Menon,120
+117,Vikram Rao,28.0,Data Science,Hyderabad,72000.0,4.0,4.1,Dr. Kavita Rao,95
+118,Pooja Menon,29.0,Marketing,Kochi,58000.0,2.0,3.6,Nandini Bose,55
+119,Nikhil Jain,34.0,Engineering,Delhi,92000.0,8.5,4.7,Suresh Menon,120
