@@ -39,19 +39,20 @@ Day_01/
 │   └── test_main.py        # Unit tests using Python unittest
 │
 ├── requirements.txt        # Dependency note (standard library only)
-├── README.md               # Project documentation
-└── .gitignore              # Files/folders excluded from Git tracking
+└── README.md               # Project documentation
 ```
+
+*(Shared `.gitignore` rules are maintained at the repository root: `../.gitignore`.)*
 
 ## Installation Instructions
 
-1. **Open a terminal inside the `Day_01` folder:**
+1. **From the repository root, open the `Day_01` folder:**
 
    ```powershell
    cd Day_01
    ```
 
-2. **Create a virtual environment:**
+2. **Create a virtual environment (or activate the shared root `.venv` if present):**
 
    ```powershell
    python -m venv .venv
@@ -134,10 +135,11 @@ Records : 0
 
 ## Git Workflow Quick Reference
 
+This project lives inside the shared training repository root (`../`). Run Git commands from the repository root so history stays unified across all days:
+
 ```bash
-git init                         # Initialize a new Git repository
 git status                       # Check tracked, untracked, and staged files
-git add .                        # Stage all changes (respecting .gitignore)
-git commit -m "Day 01: Add CSV Row Counter CLI"   # Save a snapshot with a message
+git add .                        # Stage all changes (respecting root .gitignore)
+git commit -m "chore: reorganize Day 01 into dedicated folder"   # Save a snapshot
 git log --oneline                # View commit history
 ```
