@@ -1,0 +1,139 @@
+{
+  "source_file": "student_performance.csv",
+  "random_state": 42,
+  "raw_rows": 62,
+  "exact_duplicate_rows": 2,
+  "duplicate_student_ids": 2,
+  "duplicate_audit": {
+    "id_column": "student_id",
+    "exact_duplicate_rows": 2,
+    "duplicate_id_rows": 2,
+    "identical_duplicate_ids": [
+      "S1003",
+      "S1015"
+    ],
+    "conflicting_duplicate_ids": []
+  },
+  "unique_rows": 60,
+  "missing_values_after_dedupe": {
+    "study_hours": 2,
+    "attendance_pct": 1,
+    "sleep_hours": 1,
+    "previous_score": 1
+  },
+  "final_score_stats": {
+    "count": 60,
+    "mean": 66.11,
+    "median": 64.45,
+    "variance_sample": 163.2724,
+    "std_sample": 12.7778,
+    "variance_pop": 160.5512,
+    "std_pop": 12.6709
+  },
+  "final_score_distribution": {
+    "count": 60,
+    "skewness": 0.254,
+    "skewness_interpretation": "approximately symmetric",
+    "q1": 56.075,
+    "q3": 75.625,
+    "iqr": 19.55,
+    "lower_fence": 26.75,
+    "upper_fence": 104.95,
+    "outlier_count": 0,
+    "outliers": [],
+    "frequency_distribution": [
+      {
+        "range": "39.10 - 48.60",
+        "count": 4,
+        "percentage": 6.67
+      },
+      {
+        "range": "48.60 - 58.10",
+        "count": 13,
+        "percentage": 21.67
+      },
+      {
+        "range": "58.10 - 67.60",
+        "count": 16,
+        "percentage": 26.67
+      },
+      {
+        "range": "67.60 - 77.10",
+        "count": 14,
+        "percentage": 23.33
+      },
+      {
+        "range": "77.10 - 86.60",
+        "count": 10,
+        "percentage": 16.67
+      },
+      {
+        "range": "86.60 - 96.10",
+        "count": 3,
+        "percentage": 5.0
+      }
+    ]
+  },
+  "probabilities": {
+    "unique_students": 60,
+    "P(passed=Yes)": 0.4667,
+    "P(passed=No)": 0.5333,
+    "P(study_hours>=4)": 0.3621,
+    "P(passed=Yes | study_hours>=4)": 0.8571,
+    "P(passed=Yes | study_hours<4)": 0.2432
+  },
+  "naive_split_leakage": {
+    "id_column": "student_id",
+    "train_val_overlap_ids": [
+      "S1003"
+    ],
+    "train_test_overlap_ids": [],
+    "val_test_overlap_ids": [],
+    "total_leaked_ids": 1,
+    "has_cross_split_leakage": true
+  },
+  "valid_split_leakage": {
+    "id_column": "student_id",
+    "train_val_overlap_ids": [],
+    "train_test_overlap_ids": [],
+    "val_test_overlap_ids": [],
+    "total_leaked_ids": 0,
+    "has_cross_split_leakage": false
+  },
+  "valid_split_summary": {
+    "train": {
+      "rows": 42,
+      "fraction": 0.7,
+      "positive_count": 20,
+      "positive_rate": 0.4762
+    },
+    "validation": {
+      "rows": 9,
+      "fraction": 0.15,
+      "positive_count": 4,
+      "positive_rate": 0.4444
+    },
+    "test": {
+      "rows": 9,
+      "fraction": 0.15,
+      "positive_count": 4,
+      "positive_rate": 0.4444
+    }
+  },
+  "target_leakage_findings": [
+    {
+      "feature": "final_score",
+      "corr_with_target": 0.8314,
+      "perfectly_separable": true,
+      "reason": "Perfectly separates target classes (direct target leakage!)"
+    }
+  ],
+  "recommended_modeling_features": [
+    "department",
+    "study_hours",
+    "attendance_pct",
+    "sleep_hours",
+    "practice_tests",
+    "previous_score"
+  ]
+}

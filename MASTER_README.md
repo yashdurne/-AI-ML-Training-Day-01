@@ -32,6 +32,14 @@ AI-ML-Engineering-Training/
 │   ├── notes.md
 │   └── requirements.txt
 │
+├── Day_04/                         # Statistics, Data Splits & Data Leakage Audit
+│   ├── output/
+│   ├── src/
+│   ├── tests/
+│   ├── README.md
+│   ├── notes.md
+│   └── requirements.txt
+│
 ├── .gitignore                      # Shared root-level ignore rules
 └── MASTER_README.md                # Training overview, progress & roadmap
 ```
@@ -44,15 +52,16 @@ AI-ML-Engineering-Training/
 | :---: | :--- | :--- | :--- | :---: |
 | 01 | Python Project Setup & Git | CSV Row Counter CLI | [Day_01/README.md](Day_01/README.md) | Completed |
 | 02 | NumPy & Pandas Foundations | Data Quality Report Generator + 5 Exercises | [Day_02/README.md](Day_02/README.md) · [Notes](Day_02/notes.md) | Completed (Pushed) |
-| 03 | Exploratory Data Analysis (EDA) | 5 Matplotlib charts, report & 5 insights | [Day_03/README.md](Day_03/README.md) · [Notes](Day_03/notes.md) · [Report](Day_03/output/eda_report.md) | Committed Locally (Awaiting Push Approval) |
-| 04–20 | Stats → ML → CV/YOLO → FastAPI → Capstone | See roadmap below | — | Pending |
+| 03 | Exploratory Data Analysis (EDA) | 5 Matplotlib charts, report & 5 insights | [Day_03/README.md](Day_03/README.md) · [Notes](Day_03/notes.md) · [Report](Day_03/output/eda_report.md) | Completed (Pushed) |
+| 04 | Statistics, Data Splits & Leakage | Dataset audit, stratified splits & leakage check | [Day_04/README.md](Day_04/README.md) · [Notes](Day_04/notes.md) · [Audit](Day_04/output/dataset_audit.md) | In Progress (Awaiting Review) |
+| 05–20 | Baseline ML → CV/YOLO → FastAPI → Capstone | See roadmap below | — | Pending |
 
 ## Technologies & Skills
 
 - **Core Engineering:** Python 3.11+, virtual environments (`venv`), `pathlib`, type hints, exception handling, `argparse`, Git & GitHub
-- **Data & Visualization:** NumPy, Pandas, Matplotlib, CSV auditing, EDA, Markdown/JSON reporting
-- **Testing:** `unittest` (Day 01), `pytest` (Day 02+)
-- **Upcoming Stack (Days 04–20):** Scikit-learn, OpenCV, Ultralytics YOLO, FastAPI, Model Evaluation & Responsible AI
+- **Data & Statistics:** NumPy, Pandas, Matplotlib, EDA, descriptive stats, probability, leakage auditing, Markdown/JSON reporting
+- **ML & Testing:** Scikit-learn (`train_test_split`), `unittest` (Day 01), `pytest` (Day 02+)
+- **Upcoming Stack (Days 05–20):** Scikit-learn Pipelines & Models, OpenCV, Ultralytics YOLO, FastAPI, Model Evaluation & Responsible AI
 
 ## Quick Start (From Repository Root)
 
@@ -82,13 +91,21 @@ python -m src.eda_analysis
 python -m pytest -v
 ```
 
+### Run Day 04 — Statistics, Data Splits & Data Leakage Audit
+
+```powershell
+cd Day_04
+python -m src.stats_and_splits
+python -m src.leakage_audit
+python -m pytest -v
+```
+
 *(Return to the repository root with `cd ..` before switching to another day folder.)*
 
-## Days 04–20 Roadmap
+## Days 05–20 Roadmap
 
 | Day | Focus Area | Planned Deliverable |
 | :---: | :--- | :--- |
-| 04 | Statistics, Data Splits & Data Leakage | Dataset audit & valid splitting strategy |
 | 05 | First Baseline ML Model | `DummyClassifier` baseline & evaluation |
 | 06 | Preprocessing & Feature Engineering | `ColumnTransformer` + Scikit-learn `Pipeline` |
 | 07 | Classification Models | Logistic Regression, Decision Tree, Random Forest & CV |
