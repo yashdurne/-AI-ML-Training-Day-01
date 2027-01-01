@@ -23,26 +23,36 @@ AI-ML-Engineering-Training/
 │   ├── notes.md
 │   └── requirements.txt
 │
+├── Day_03/                         # Exploratory Data Analysis (EDA) & Matplotlib
+│   ├── data/
+│   ├── output/
+│   ├── src/
+│   ├── tests/
+│   ├── README.md
+│   ├── notes.md
+│   └── requirements.txt
+│
 ├── .gitignore                      # Shared root-level ignore rules
 └── MASTER_README.md                # Training overview, progress & roadmap
 ```
 
-*(Local GitHub remote: `https://github.com/yashdurne/-AI-ML-Training-Day-01`)*
+*(GitHub repository: `https://github.com/yashdurne/-AI-ML-Training.git`)*
 
 ## Day-Wise Progress
 
 | Day | Topic | Project / Deliverable | Documentation | Status |
 | :---: | :--- | :--- | :--- | :---: |
 | 01 | Python Project Setup & Git | CSV Row Counter CLI | [Day_01/README.md](Day_01/README.md) | Completed |
-| 02 | NumPy & Pandas Foundations | Data Quality Report Generator + 5 Exercises | [Day_02/README.md](Day_02/README.md) · [Notes](Day_02/notes.md) | Committed (Awaiting Final Review) |
-| 03–20 | EDA → ML → CV/YOLO → FastAPI → Capstone | See roadmap below | — | Pending |
+| 02 | NumPy & Pandas Foundations | Data Quality Report Generator + 5 Exercises | [Day_02/README.md](Day_02/README.md) · [Notes](Day_02/notes.md) | Completed (Pushed) |
+| 03 | Exploratory Data Analysis (EDA) | 5 Matplotlib charts, report & 5 insights | [Day_03/README.md](Day_03/README.md) · [Notes](Day_03/notes.md) · [Report](Day_03/output/eda_report.md) | Committed Locally (Awaiting Push Approval) |
+| 04–20 | Stats → ML → CV/YOLO → FastAPI → Capstone | See roadmap below | — | Pending |
 
 ## Technologies & Skills
 
 - **Core Engineering:** Python 3.11+, virtual environments (`venv`), `pathlib`, type hints, exception handling, `argparse`, Git & GitHub
-- **Data & Analytics:** NumPy, Pandas, CSV data auditing, Markdown/JSON reporting
+- **Data & Visualization:** NumPy, Pandas, Matplotlib, CSV auditing, EDA, Markdown/JSON reporting
 - **Testing:** `unittest` (Day 01), `pytest` (Day 02+)
-- **Upcoming Stack (Days 03–20):** Matplotlib, Scikit-learn, OpenCV, Ultralytics YOLO, FastAPI, Model Evaluation & Responsible AI
+- **Upcoming Stack (Days 04–20):** Scikit-learn, OpenCV, Ultralytics YOLO, FastAPI, Model Evaluation & Responsible AI
 
 ## Quick Start (From Repository Root)
 
@@ -64,13 +74,20 @@ python -m src.data_quality_report data/employees_raw.csv --key-column emp_id
 python -m pytest -v
 ```
 
+### Run Day 03 — Exploratory Data Analysis (EDA)
+
+```powershell
+cd Day_03
+python -m src.eda_analysis
+python -m pytest -v
+```
+
 *(Return to the repository root with `cd ..` before switching to another day folder.)*
 
-## Days 03–20 Roadmap
+## Days 04–20 Roadmap
 
 | Day | Focus Area | Planned Deliverable |
 | :---: | :--- | :--- |
-| 03 | Exploratory Data Analysis (EDA) | 4+ visualizations and 5 evidence-based observations |
 | 04 | Statistics, Data Splits & Data Leakage | Dataset audit & valid splitting strategy |
 | 05 | First Baseline ML Model | `DummyClassifier` baseline & evaluation |
 | 06 | Preprocessing & Feature Engineering | `ColumnTransformer` + Scikit-learn `Pipeline` |
